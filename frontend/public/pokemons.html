@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Buscador de Pokémon</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 2rem; }
+    .card { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; max-width: 300px; margin: 2rem auto; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    img { max-width: 100px; }
+  </style>
+</head>
+<body>
+  <h1>🔍 Busca tu Pokémon</h1>
+  <input type="text" id="searchInput" placeholder="Ej. bulbasaur" />
+  <button onclick="searchPokemon()">Buscar</button>
+
+  <div id="pokemonCard" class="card" style="display:none;"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
